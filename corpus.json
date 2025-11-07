@@ -1,0 +1,580 @@
+[
+  {
+    "id": null,
+    "metadata": {
+      "source": "Malicious Desertion by Spouse"
+    },
+    "page_content": "If a husband abandons his wife without providing maintenance or communication for a continuous period, the wife should first gather proof of desertion such as witness statements, correspondence, or financial records. She can then file a case for malicious desertion in the District Court. The court may issue a decree of divorce if desertion is proven, and she may also claim maintenance or compensation through the same proceedings.",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "source": "Kandyan Law Divorce Grounds"
+    },
+    "page_content": "When a couple married under Kandyan law seeks divorce, they must identify a valid ground such as on grounds like adultery, desertion for two years, or inability to live together for a year, and can be requested by either spouse, or both jointly for mutual consent. The petitioner should file an action in the District Court within the area where either spouse resides. Supporting evidence and witnesses should be submitted, and the court will proceed to trial before granting a decree of divorce if the ground is established.",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "source": "Maintenance for Child Born Out of Wedlock"
+    },
+    "page_content": "If a child is born out of wedlock, the mother should file a maintenance application in the Magistrate\u2019s Court under the Maintenance Act. She must produce evidence of paternity through witness testimony, correspondence, or DNA testing. Once paternity is proven, the court can order the alleged father to pay monthly maintenance for the child\u2019s upkeep and education.",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "source": "Protection Orders in Domestic Violence"
+    },
+    "page_content": "When domestic violence occurs, the victim should immediately report the incident to the nearest police station or Women and Children\u2019s Desk. Thereafter, an application for a Protection Order under the Prevention of Domestic Violence Act should be filed in the Magistrate\u2019s Court. The court may issue an interim order prohibiting the abuser from contacting or approaching the victim pending a full hearing.",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "source": "Proving Adultery in Divorce"
+    },
+    "page_content": "If a spouse suspects the other of adultery, they must collect admissible evidence such as messages, witness accounts, or photographs before filing a divorce petition. The petition should be filed in the District Court under the Marriage Registration Ordinance citing adultery as a ground. The court will require strong proof before granting a decree nisi and subsequently a decree absolute.",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "source": "Child Custody Disputes"
+    },
+    "page_content": "When parents dispute custody of minor children after separation, either party can file an application for custody in the District Court. The applicant should submit details about the child\u2019s schooling, health, and welfare. The court will conduct an inquiry and decide based on the best interests of the child, possibly appointing probation officers to report on the child\u2019s condition.",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "source": "Interim Maintenance During Divorce"
+    },
+    "page_content": "A wife seeking interim maintenance during pending divorce proceedings should make a formal motion to the District Court. She must show dependency, lack of support, and the husband\u2019s ability to pay. The court may issue an interim maintenance order pending the conclusion of the main divorce case.",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "source": "Annulment for Bigamy"
+    },
+    "page_content": "If a spouse conceals an existing marriage at the time of a new marriage, the innocent spouse may petition the District Court for annulment under the Marriage Registration Ordinance. Certified copies of marriage certificates and witness evidence should be produced. The court may declare the subsequent marriage null and void due to bigamy.",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "source": "Child Adoption Process"
+    },
+    "page_content": "A person wishing to legally adopt a child must submit a petition for adoption to the District Court under the Adoption of Children Ordinance. The petitioner should obtain consent from the Department of Probation and Child Care Services, provide character references, and attend a court hearing. If satisfied that adoption serves the child\u2019s best interests, the court issues an Adoption Order.",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "source": "International Child Abduction"
+    },
+    "page_content": "If a parent unlawfully removes a child from Sri Lanka during custody disputes, the other parent should immediately file an enjoining order in the District Court to prevent further travel. A notice can also be sent to the Department of Immigration and Emigration to block the child\u2019s passport. The court may issue interim custody and travel restrictions until the case is determined.",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "source": "Enforcement of Maintenance Orders"
+    },
+    "page_content": "Where a parent fails to pay court-ordered maintenance, the aggrieved party may apply to the Magistrate\u2019s Court for enforcement under the Maintenance Act. The applicant should file a motion supported by an affidavit showing arrears. The court can issue a warrant to recover unpaid sums or impose fines or imprisonment for default.",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "source": "Religious Conversion and Divorce"
+    },
+    "page_content": "If marital breakdown occurs due to one spouse\u2019s conversion to another religion, the other spouse cannot seek divorce solely on that ground. However, if cruelty or desertion follows, a divorce petition may be filed in the District Court citing those valid grounds. Mediation or reconciliation may be attempted before trial.",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "source": "Appointment of Guardianship"
+    },
+    "page_content": "When both parents of a minor child are deceased, a relative or suitable guardian should apply to the District Court for appointment as guardian under the Civil Procedure Code. The applicant must show relationship, capacity, and means to care for the child. The court, assisted by the Probation Department, determines the most suitable guardian for the child\u2019s welfare.",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "source": "Right to Matrimonial Home"
+    },
+    "page_content": "A wife residing in the matrimonial home has the right to remain there unless a valid court order authorizes eviction. If the husband attempts to remove her unlawfully, she may file an injunction in the District Court to restrain him. Police assistance can also be sought to ensure compliance with the court\u2019s order.",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "source": "Muslim Law Divorce Registration"
+    },
+    "page_content": "Under Muslim personal law, a husband pronouncing talaq must register it under the Muslim Marriage and Divorce Act before the Qazi. The husband should file the declaration with reasons for divorce, after which the Qazi records and issues notice to the wife. Failure to follow registration renders the talaq invalid under law.",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "source": "Muslim Law \u2013 Fasah Dissolution"
+    },
+    "page_content": "A wife seeking dissolution of marriage under Muslim law may file a fasah application before the Qazi Court citing cruelty, neglect, or failure to provide maintenance. The Qazi conducts an inquiry, and if grounds are proven, issues a certificate of dissolution which is then registered under the Muslim Marriage and Divorce Act.",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "source": "Interim Protection in Domestic Violence"
+    },
+    "page_content": "In cases of domestic abuse, the victim should immediately contact the nearest police station for protection and medical care. She can then file an application in the Magistrate\u2019s Court for an Interim Protection Order under the Prevention of Domestic Violence Act. The court may prohibit the respondent from entering the victim\u2019s home or contacting her until the full hearing.",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "source": "Inheritance Rights of Surviving Spouse"
+    },
+    "page_content": "If a spouse dies intestate, the surviving spouse or children should apply to the District Court for administration of the estate under the Matrimonial Rights and Inheritance Ordinance. The applicant must file an affidavit listing assets and heirs. After probate or letters of administration are granted, distribution is made according to legal entitlements.",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "source": "Property Transfers under Thesawalamai Law"
+    },
+    "page_content": "Couples married under Thesawalamai law who wish to transfer property between spouses must register the transfer in writing before the Land Registry. The parties should prepare a deed attested by a notary and submit it for registration in Jaffna or relevant district. Failure to register renders the transaction void under Thesawalamai law.",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "source": "Maintenance During Pregnancy"
+    },
+    "page_content": "A pregnant wife abandoned by her husband may file a maintenance claim in the Magistrate\u2019s Court under the Maintenance Act. She should produce medical records confirming pregnancy and evidence of the husband\u2019s neglect. The court may order monthly maintenance for her and the unborn child until delivery and beyond.",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "source": "Presumption of Death of Spouse"
+    },
+    "page_content": "If a spouse has been missing for more than seven years without trace, the other may petition the District Court for a declaration of presumed death under the Evidence Ordinance. The petitioner should submit police reports, newspaper notices, or witness statements. Once declared, the spouse may remarry or settle inheritance matters legally.",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "source": "Deed of Separation"
+    },
+    "page_content": "When a married couple under the Marriage Registration Ordinance wishes to separate without divorce, they can execute a deed of separation through a notary. The deed should outline terms of custody, maintenance, and property division. Although not a divorce, it serves as legal recognition of separation until further court action.",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "source": "Paternity Disputes and DNA Evidence"
+    },
+    "page_content": "In paternity disputes, either parent may apply to the District Court requesting a DNA test under the Evidence Ordinance. The court may issue an order to conduct testing at a government-approved laboratory. The results serve as conclusive proof for maintenance, custody, or inheritance proceedings.",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "source": "False Allegations of Adultery"
+    },
+    "page_content": "A spouse falsely accused of adultery and suffering reputational harm may file a defamation suit in the District Court. The plaint should detail the false statements, identify witnesses, and claim damages. The court may award monetary compensation if defamation is proven.",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "source": "Post-Adoption Monitoring"
+    },
+    "page_content": "Adoptive parents must periodically submit a post-adoption report to the Department of Probation and Child Care Services. This report outlines the child\u2019s health, education, and adjustment to the new family. Failure to comply can result in follow-up inquiries or court directions to ensure the child\u2019s welfare.",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "source": "Judicial Separation"
+    },
+    "page_content": "A spouse who feels unsafe but is unwilling to seek divorce may apply for judicial separation in the District Court under the Marriage Registration Ordinance. The applicant should prove cruelty, neglect, or desertion. The court may issue a decree of separation allowing parties to live apart while preserving the marriage bond.",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "source": "Mediation in Family Disputes"
+    },
+    "page_content": "Family disputes such as maintenance, custody, or property issues may be referred to mediation before litigation. Either party can request assistance from a Mediation Board established under the Mediation Boards Act. If settlement fails, the matter can proceed to the appropriate court with a mediation report attached.",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "source": "Unauthorized Sale of Matrimonial Property"
+    },
+    "page_content": "If one spouse sells jointly owned property without the other\u2019s consent, the aggrieved spouse can file an action in the District Court seeking cancellation of the deed and an injunction preventing further transactions. The court may also register a lis pendens notice on the property to protect ownership rights during proceedings.",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "source": "Cohabitation Without Marriage"
+    },
+    "page_content": "When partners cohabit without marriage, they are not recognized as spouses under Sri Lankan law. However, if children are born, the mother may file for maintenance in the Magistrate\u2019s Court under the Maintenance Act. She should provide evidence of paternity and the child\u2019s needs to obtain an order for child support.",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "source": "Grandparent Visitation Rights"
+    },
+    "page_content": "A grandparent denied access to grandchildren after separation of the parents may apply to the District Court for visitation rights. The applicant must demonstrate an existing relationship and that visitation benefits the child\u2019s welfare. The court may grant periodic visitation or supervised meetings depending on circumstances.",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "source": "Divorce Procedure"
+    },
+    "page_content": "Divorce proceedings under the Marriage Registration Ordinance begin with filing a plaint in the District Court, followed by the defendant\u2019s answer. The court then conducts trial proceedings, and if the grounds are proven, issues a decree nisi which becomes absolute after the statutory period unless appealed.",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "source": "Asset Protection During Divorce"
+    },
+    "page_content": "A spouse may apply to the District Court for an interim injunction preventing the other from selling or disposing of joint assets during divorce proceedings. The applicant must show ownership and risk of dissipation. The court may issue the injunction pending final judgment on property division.",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "source": "Recovery of Dowry Property"
+    },
+    "page_content": "If dowry property given at marriage is not returned after separation, the aggrieved party can file a recovery action in the District Court. The plaint should list the dowry items with evidence of transfer. The court may order the return of property or payment of its monetary value.",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "source": "Police Arrest and Alleged Mistreatment"
+    },
+    "page_content": "If a person is arrested by the police and suffers physical abuse during detention, the first step is to seek immediate medical attention and obtain a medical report. The individual should then lodge a complaint with the Human Rights Commission of Sri Lanka (HRCSL) and the National Police Commission. For legal recourse, a Fundamental Rights petition can be filed in the Supreme Court under Article 11 for torture and Article 13 for unlawful detention. The petition must be submitted within one month of the incident, supported by medical and police records.",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "source": "Arrest Without Being Informed of Reasons"
+    },
+    "page_content": "If a person is arrested under emergency regulations but not informed of the reasons, they may challenge the detention by filing a Fundamental Rights petition in the Supreme Court under Article 13(1) of the Constitution. Before doing so, the person or their representative should obtain documentation of arrest, such as detention orders, and make a written complaint to the HRCSL. The petition must be filed within one month from the date of arrest or detention.",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "source": "Employment Discrimination in Public Sector"
+    },
+    "page_content": "If a citizen is discriminated against in public employment based on political opinion, ethnicity, or religion, they can file a Fundamental Rights petition under Article 12(2) of the Constitution. The aggrieved party should gather relevant employment records, correspondence, and witness statements. A written complaint can first be made to the Public Service Commission or HRCSL before filing the petition within one month to the Supreme Court.",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "source": "Unfair University Admission Decision"
+    },
+    "page_content": "If a student is denied university admission despite meeting the required qualifications due to arbitrary decisions, they can file a Fundamental Rights petition under Article 12(1) for violation of equality before the law. Before filing, the student should collect official admission correspondence and complaint copies made to the University Grants Commission (UGC). The petition must be filed in the Supreme Court within one month of the rejection notice.",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "source": "Detention Beyond 24 Hours Without Magistrate"
+    },
+    "page_content": "If a person is detained for more than 24 hours without being produced before a Magistrate, it constitutes a violation of Article 13(2) of the Constitution. The person or their family should immediately inform the HRCSL or an attorney to prepare a Fundamental Rights application. The petition should be filed in the Supreme Court within one month of the unlawful detention.",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "source": "Suppression of Freedom of Expression"
+    },
+    "page_content": "If a journalist is prevented from publishing material or has property confiscated by authorities without a valid court order, this violates the freedom of speech and expression under Article 14(1)(a). The journalist should obtain details of the seizure, file a complaint with the HRCSL, and file a Fundamental Rights petition in the Supreme Court within one month.",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "source": "Unlawful Dispersal of Peaceful Protest"
+    },
+    "page_content": "When a peaceful protest is dispersed by force without legal justification, affected individuals can seek relief under Article 14(1)(b) for violation of the freedom of peaceful assembly. Victims should gather video evidence, medical reports if injured, and file a complaint with the HRCSL before submitting a Fundamental Rights petition to the Supreme Court within one month.",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "source": "Inhuman or Degrading Treatment by Officials"
+    },
+    "page_content": "If a person is subjected to inhuman or degrading treatment by a public official, they should make a detailed complaint to the HRCSL and seek immediate medical documentation. A Fundamental Rights petition may then be filed in the Supreme Court under Article 11 within one month of the incident, requesting compensation and disciplinary action against the official.",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "source": "Arbitrary Transfer of Public Servant"
+    },
+    "page_content": "If a government officer is transferred arbitrarily as political retaliation, they can challenge the decision by filing a Fundamental Rights petition under Article 12(1) for unequal treatment. The officer should first appeal internally to the Public Service Commission and obtain copies of correspondence before filing in the Supreme Court within one month of the transfer order.",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "source": "Unlawful Seizure of Property"
+    },
+    "page_content": "If a citizen\u2019s property is seized by authorities without lawful authority or compensation, they can seek redress through a Fundamental Rights petition under Article 12(1) and Article 14(1)(g) for violation of equality and freedom to engage in lawful occupation. The person should collect title deeds, seizure records, and file the petition in the Supreme Court within one month of the action.",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "source": "Denial of Access to Legal Counsel"
+    },
+    "page_content": "If a remand prisoner is denied access to legal counsel or family, this violates Articles 13(3) and 13(5). The detainee or family should lodge complaints with the Prison Commissioner General and the HRCSL. If the issue persists, a Fundamental Rights petition should be filed in the Supreme Court within one month of the denial.",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "source": "Unlawful Travel Restriction"
+    },
+    "page_content": "When the state unlawfully restricts travel abroad by withholding a passport or imposing a travel ban without a valid court order, the affected person may file a Fundamental Rights petition under Article 14(1)(h). Before filing, they should obtain written reasons from the Immigration Department and submit a complaint to the HRCSL. The petition must be filed within one month of the restriction.",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "source": "Police Refusal to Record Complaint"
+    },
+    "page_content": "If police refuse to record a complaint or intimidate a person who attempts to file one, it constitutes a violation of Article 12(1) ensuring equality before the law. The person should note details of the officers involved and make a written complaint to the HRCSL and the National Police Commission before filing a Fundamental Rights petition in the Supreme Court.",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "source": "Denial of Media Access to Public Event"
+    },
+    "page_content": "If a journalist is denied access to a public event solely because of critical reporting, this may violate the right to freedom of expression and information under Articles 14(1)(a) and 14A. The journalist should document the denial, file a complaint with the HRCSL, and file a Fundamental Rights petition in the Supreme Court within one month of the incident.",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "source": "Unlawful Refusal of Information Request"
+    },
+    "page_content": "If a public authority delays or refuses to release information under the Right to Information Act without lawful exemption, the applicant may appeal to the designated RTI Commission. If the refusal persists, a Fundamental Rights petition may be filed under Article 14A within one month of the final decision, supported by copies of the RTI requests and responses.",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "source": "Suppression of Political Meeting"
+    },
+    "page_content": "When a lawful public meeting organized by a political group is prohibited by the authorities without valid grounds, the organizers may challenge the decision through a Fundamental Rights petition under Articles 14(1)(b) and 14(1)(c). Evidence such as police correspondence and permits should be attached to the petition filed within one month in the Supreme Court.",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "source": "Arbitrary Arrest Without Warrant"
+    },
+    "page_content": "If a citizen is subjected to arbitrary arrest on suspicion without a warrant or reasonable grounds, they can challenge the action under Article 13(1) for unlawful arrest. The individual or their representative should immediately report the arrest to the HRCSL and file a Fundamental Rights petition in the Supreme Court within one month of arrest.",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "source": "Discrimination in Public Licensing"
+    },
+    "page_content": "If a public authority discriminates in granting business licenses or tenders, the aggrieved party may file a Fundamental Rights petition under Article 12(1) for unequal treatment. The petitioner should collect application documents, rejection letters, and correspondence before filing within one month in the Supreme Court.",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "source": "Denial of Medical Care in Prison"
+    },
+    "page_content": "If prison officials deny medical treatment to an inmate, it violates Article 11 of the Constitution. The inmate or their family should immediately report the matter to the HRCSL and Prison Commissioner. A Fundamental Rights petition may be filed in the Supreme Court within one month seeking orders for medical treatment and compensation.",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "source": "Assault on Journalist by Officials"
+    },
+    "page_content": "If a journalist is physically assaulted by state officials while reporting, this violates freedom of expression and protection from torture under Articles 11 and 14(1)(a). The journalist should obtain medical evidence and file complaints with the HRCSL and Police Commission before filing a Fundamental Rights petition in the Supreme Court within one month.",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "source": "Unfair University Expulsion Without Inquiry"
+    },
+    "page_content": "If a student is expelled from a state university without being given a fair inquiry or opportunity to defend themselves, they may challenge the decision by filing a Fundamental Rights petition under Article 12(1) for denial of natural justice. The student should attach the expulsion letter and any correspondence showing lack of due process to the petition filed within one month.",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "source": "Unlawful Police Raid and Property Damage"
+    },
+    "page_content": "When police destroy or seize property during an unlawful raid without a court warrant, the affected person may file a Fundamental Rights petition under Article 12(1) for arbitrary state action. The person should collect photographs, receipts, and witness affidavits and file the petition within one month of the incident in the Supreme Court.",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "source": "Unlawful Surveillance and Privacy Violation"
+    },
+    "page_content": "If a person is kept under surveillance or has their communications intercepted without judicial authorization, it constitutes a violation of Article 14(1)(e) protecting privacy. The person should document the intrusion and lodge a complaint with the HRCSL before filing a Fundamental Rights petition in the Supreme Court within one month.",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "source": "Prolonged Solitary Confinement"
+    },
+    "page_content": "When a prisoner is subjected to solitary confinement for extended periods without cause, they or their family may file a complaint with the HRCSL and then a Fundamental Rights petition in the Supreme Court under Article 11 for inhuman treatment. The petition should include prison correspondence and medical reports.",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "source": "Denial of Voting Rights"
+    },
+    "page_content": "If a citizen is prevented from participating in an election or their name is unlawfully removed from the electoral register, they can file a Fundamental Rights petition under Article 14(1)(a) for violation of political rights. The voter should attach evidence such as polling cards or letters from the Election Commission when filing in the Supreme Court within one month.",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "source": "Arbitrary Revocation of Business License"
+    },
+    "page_content": "If state authorities seize a business license without following lawful procedure, the affected party can challenge the act under Article 12(1) for arbitrary administrative action. Before filing, a written complaint may be lodged with the relevant ministry or HRCSL. The petition must be filed in the Supreme Court within one month of the seizure.",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "source": "Denial of NGO Registration"
+    },
+    "page_content": "If a government officer refuses to register a lawful organization or NGO without valid reason, the organizers can file a Fundamental Rights petition under Articles 12(1) and 14(1)(c) for violation of the right to association. Supporting documents and prior correspondence with the registering authority should be attached to the petition filed within one month.",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "source": "Disability Discrimination in Public Facilities"
+    },
+    "page_content": "If a person is denied equal access to a public facility such as a park or library due to disability, they may file a Fundamental Rights petition under Articles 12(1) and 12(2) for discrimination. The individual should document the denial, make a complaint to the HRCSL, and file the petition in the Supreme Court within one month.",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "source": "Discriminatory Denial of Promotion"
+    },
+    "page_content": "If a public servant is denied promotion based on ethnicity or political opinion, they can file a Fundamental Rights petition under Article 12(2). Before filing, they should appeal to the Public Service Commission and retain copies of evaluation reports. The petition must be filed within one month of the final decision.",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "source": "Police Excessive Force at Protest"
+    },
+    "page_content": "If a police officer uses excessive force resulting in injury or property damage during a lawful protest, affected individuals may file a complaint with the HRCSL and seek redress through a Fundamental Rights petition under Articles 11 and 14(1)(b). The petition should be filed within one month, supported by photographs and medical reports.",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "source": "School Admission Discrimination"
+    },
+    "page_content": "If a public school denies admission to a child based on religion or caste, the parents may file a Fundamental Rights petition under Article 12(2) for discriminatory treatment. Before filing, the parents should lodge a written complaint with the Zonal Education Office and attach all related documents to the Supreme Court petition filed within one month.",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "source": "Media Bias During Elections"
+    },
+    "page_content": "If state media denies airtime to an opposition candidate during an election campaign, the candidate can file a Fundamental Rights petition under Articles 12(1) and 14(1)(a) for violation of equality and freedom of political expression. The complaint should be supported with correspondence or proof of refusal and filed in the Supreme Court within one month.",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "source": "Death in Police Custody"
+    },
+    "page_content": "If a person in police custody dies due to torture or neglect, the family may file complaints with the HRCSL, the Police Commission, and the Attorney General\u2019s Department. A Fundamental Rights petition can then be filed under Articles 11 and 13(4) within one month seeking justice and compensation for the unlawful death.",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "source": "Indefinite Suspension Without Inquiry"
+    },
+    "page_content": "If a public employee is suspended from duty indefinitely without being informed of the reasons or given an opportunity to respond, they may file a Fundamental Rights petition under Article 12(1) for violation of equality and natural justice. The employee should first request written reasons for suspension and lodge a complaint with the Public Service Commission or the Human Rights Commission of Sri Lanka (HRCSL). If the issue is not resolved, a Fundamental Rights petition can be filed in the Supreme Court within one month, seeking reinstatement or compensation.",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "source": "Denial of Access to Public Information or Meetings"
+    },
+    "page_content": "If a citizen is denied access to a public document or prevented from attending a local government meeting open to the public, it may amount to a violation of the right to information and participation under Articles 14A and 12(1) of the Constitution. The individual should first make a written request citing the Right to Information Act and appeal to the designated officer. If the refusal persists without valid exemption, a Fundamental Rights petition can be filed in the Supreme Court within one month, requesting enforcement of transparency and accountability obligations.",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "source": "Violation of Freedom of Religion or Belief"
+    },
+    "page_content": "If a person is prevented from practicing their religion, forced to participate in another faith, or harassed due to conversion, it constitutes a violation of Article 10 of the Constitution, which protects freedom of thought, conscience, and religion. The aggrieved person should first file a written complaint with the Human Rights Commission of Sri Lanka (HRCSL) and obtain supporting evidence such as police entries, witness statements, or media reports. A Fundamental Rights petition may then be filed in the Supreme Court within one month of the violation.",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "source": "Discrimination in Access to Public Worship"
+    },
+    "page_content": "If a citizen is denied access to a place of public worship such as a temple, mosque, or church on the basis of religion, ethnicity, or caste, it violates Article 12(3) of the Constitution. The individual should first lodge a written complaint with the HRCSL or local police. If unresolved, a Fundamental Rights petition can be filed in the Supreme Court within one month, supported by witness statements or photographic evidence of the denial.",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "source": "Violation of Freedom of Association or Organization"
+    },
+    "page_content": "If a public authority refuses to register or interferes with a lawful association, trade union without valid reason, it violates the right to freedom of association guaranteed under Article 14(1)(c) of the Constitution. The organizers should lodge a complaint with the Human Rights Commission of Sri Lanka or the Registrar of Trade Unions, and may file a Fundamental Rights petition in the Supreme Court within one month, attaching correspondence and evidence of refusal.",
+    "type": "Document"
+  },
+  {
+    "id": null,
+    "metadata": {
+      "source": "Restriction of Lawful Occupation or Business"
+    },
+    "page_content": "If a person\u2019s lawful business or professional activities are restricted or property essential for livelihood is seized without due process, it violates the right to engage in a lawful occupation under Article 14(1)(g) of the Constitution. The affected individual should gather business licenses, correspondence, and seizure notices, and file a complaint with the HRCSL. If unresolved, a Fundamental Rights petition can be filed in the Supreme Court within one month.",
+    "type": "Document"
+  }
+]
+/tmp/ipython-input-3106926574.py:296: PydanticDeprecatedSince20: The `dict` method is deprecated; use `model_dump` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.11/migration/
+  json_data = json.dumps([doc.dict() for doc in documents], indent=2)
